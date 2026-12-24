@@ -4,7 +4,9 @@
   - **Undergraduate (2022-2026)**: School of Intelligent Software and Engineering, **Nanjing University**.
   - **Master's (Incoming 2026)**: School of Computer Science, **Shanghai Jiao Tong University**, specializing in **Software Engineering**.
 - 🚀 **Research & Interests**: 
-  - Game Engines: Interested in engine architecture, real-time rendering, and low-level graphics programming. Currently exploring Godot internals and Vulkan API.
+  - **AI Agents & Developer Tools**: Building tools for coding agents, with a focus on context portability, cross-runtime interoperability, and agent workflows.
+  - **Game Engines & Graphics**: Interested in engine architecture, real-time rendering, and low-level graphics programming. Exploring Godot internals, Vulkan, and shared-world XR architectures.
+  - **Game Design & AI**: Enjoy designing game mechanics, experimenting with reinforcement learning and agent-driven NPCs.
 - 📫 **Contact**: 
   - 🏫 [mojomao@sjtu.edu.cn](mailto:mojomao@sjtu.edu.cn)
 
